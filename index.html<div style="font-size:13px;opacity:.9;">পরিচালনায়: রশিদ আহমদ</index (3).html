@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4b2e1e">
+  <title>আহমদ শাহ ফার্ণিচার</title>
+  <style>
+    :root{--brown:#4b2e1e;--gold:#d6a45b;--cream:#fffaf2;--ink:#29231e}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+    header{background:linear-gradient(135deg,#382116,#70452b);color:#fff;padding:34px 18px 28px;text-align:center}
+    .brand-mark{width:64px;height:64px;margin:0 auto 12px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:30px}
+    h1{font-size:clamp(27px,6vw,40px);margin:0 0 5px}
+    .tagline{margin:0;color:#f2dfc8}
+    .manager{display:inline-block;margin-top:13px;padding:5px 15px;border:1px solid #d6a45b;border-radius:30px;color:#ffe1b2;font-size:14px}
+    nav{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;background:#fff;padding:12px;border-bottom:1px solid #eadfce;position:sticky;top:0;z-index:2}
+    nav a{color:var(--brown);text-decoration:none;padding:7px 12px;border-radius:20px;font-weight:650;font-size:14px}
+    nav a:hover{background:#f2e6d6}
+    .wrap{max-width:1050px;margin:auto;padding:25px 16px}
+    .intro{text-align:center;padding:8px 0 22px}
+    .intro h2,.section-title{color:var(--brown);margin:0 0 8px}
+    .intro p{margin:0;color:#67594d}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .product{background:#fff;border:1px solid #eadfce;border-radius:15px;overflow:hidden;box-shadow:0 5px 18px #4b2e1e0d}
+    .photo{height:145px;background:linear-gradient(135deg,#ead8bd,#c69a69);display:grid;place-items:center;font-size:48px}
+    .product-info{padding:15px}
+    .product h3{margin:0 0 5px;color:var(--brown);font-size:19px}
+    .price{font-weight:750;color:#9a5b1c;margin:6px 0 12px}
+    .order{display:block;text-align:center;text-decoration:none;background:#16834a;color:white;padding:9px 12px;border-radius:8px;font-weight:700}
+    .order:hover{background:#10683a}
+    .about{background:#f3e8d8;border-radius:15px;padding:20px;margin-top:30px}
+    .about p{margin:7px 0}
+    .contact{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .contact a{color:#fff;background:var(--brown);padding:9px 14px;border-radius:8px;text-decoration:none}
+    footer{text-align:center;background:#2f2119;color:#f4e6d4;padding:20px 12px;margin-top:28px;font-size:14px}
+    footer strong{color:#f1c27d}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand-mark" aria-hidden="true">🪑</div>
+    <h1>আহমদ শাহ ফার্ণিচার</h1>
+    <p class="tagline">রুচিশীল ডিজাইন • মানসম্মত কাঠের আসবাব</p>
+    <div class="manager">পরিচালনায়: রসিদ আহমদ</div>
+  </header>
+
+  <nav aria-label="প্রধান মেনু">
+    <a href="#home">হোম</a>
+    <a href="#products">আমাদের পণ্য</a>
+    <a href="#about">আমাদের সম্পর্কে</a>
+    <a href="#contact">যোগাযোগ</a>
+  </nav>
+
+  <main class="wrap" id="home">
+    <section class="intro">
+      <h2>আপনার ঘরের সৌন্দর্যে কাঠের ছোঁয়া</h2>
+      <p>খাট, আলমারি, সোফা, দরজা ও পছন্দমতো ফার্ণিচারের অর্ডার করুন।</p>
+    </section>
+
+    <section id="products">
+      <h2 class="section-title">আমাদের পণ্য</h2>
+      <div class="grid">
+        <article class="product">
+          <div class="photo" aria-hidden="true">🗄️</div>
+          <div class="product-info">
+            <h3>কারুকাজ করা আলমারি</h3>
+            <p>সুন্দর নকশার কাঠের আলমারি।</p>
+            <div class="price">৳ ৩০,০০০</div>
+            <a class="order" href="https://wa.me/8801718004160?text=%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%81%E0%A6%95%E0%A6%BE%E0%A6%9C%20%E0%A6%95%E0%A6%B0%E0%A6%BE%20%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank" rel="noopener">WhatsApp-এ অর্ডার</a>
+          </div>
+        </article>
+        <article class="product">
+          <div class="photo" aria-hidden="true">🪵</div>
+          <div class="product-info">
+            <h3>কাঠের শোকেস</h3>
+            <p>ঘর সাজানোর জন্য আকর্ষণীয় শোকেস।</p>
+            <div class="price">৳ ৩০,০০০</div>
+            <a class="order" href="https://wa.me/8801718004160?text=%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A7%87%E0%A6%B0%20%E0%A6%B6%E0%A7%8B%E0%A6%95%E0%A7%87%E0%A6%B8%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank" rel="noopener">WhatsApp-এ অর্ডার</a>
+          </div>
+        </article>
+        <article class="product">
+          <div class="photo" aria-hidden="true">🛏️</div>
+          <div class="product-info">
+            <h3>খাট</h3>
+            <p>বিভিন্ন ডিজাইনের কাঠের খাট।</p>
+            <a class="order" href="https://wa.me/8801718004160?text=%E0%A6%96%E0%A6%BE%E0%A6%9F%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank" rel="noopener">WhatsApp-এ অর্ডার</a>
+          </div>
+        </article>
+        <article class="product">
+          <div class="photo" aria-hidden="true">🛋️</div>
+          <div class="product-info">
+            <h3>সোফা</h3>
+            <p>আপনার পছন্দমতো সোফা সেট।</p>
+            <a class="order" href="https://wa.me/8801718004160?text=%E0%A6%B8%E0%A7%8B%E0%A6%AB%E0%A6%BE%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank" rel="noopener">WhatsApp-এ অর্ডার</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title">আমাদের সম্পর্কে</h2>
+      <p><strong>আহমদ শাহ ফার্ণিচার</strong> — আপনার পছন্দ ও প্রয়োজন অনুযায়ী ফার্ণিচার অর্ডারের বিশ্বস্ত ঠিকানা।</p>
+      <p><strong>পরিচালনায়:</strong> রসিদ আহমদ</p>
+    </section>
+
+    <section class="about" id="contact">
+      <h2 class="section-title">যোগাযোগ</h2>
+      <p><strong>ঠিকানা:</strong> সিলেট, গোলাপগঞ্জ, আছিরগঞ্জ বাজার, আমকোনা মাদ্রাসা রোড</p>
+      <p><strong>মোবাইল:</strong> 01718004160</p>
+      <div class="contact">
+        <a href="tel:01718004160">কল করুন</a>
+        <a href="https://wa.me/8801718004160" target="_blank" rel="noopener">WhatsApp করুন</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>আহমদ শাহ ফার্ণিচার</strong><br>
+    পরিচালনায়: রসিদ আহমদ<br>
+    © 2026 সর্বস্বত্ব সংরক্ষিত
+  </footer>
+</body>
+</html>
